@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Ian Toledo — Clones digitales y avatares virtuales para marcas personales y empresas.">
   <meta name="theme-color" content="#080808">
+  <link rel="canonical" href="https://iant0l3d0.github.io/ian-toledo-ai-studio/">
+  <!-- Vista previa al compartir el link (WhatsApp, mail, LinkedIn, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ian Toledo">
+  <meta property="og:title" content="Ian Toledo — Clones digitales y avatares IA">
+  <meta property="og:description" content="Una imagen, contenido sin límite. Videos con clones y avatares IA para marcas que quieren vender más en redes sin frenar por grabaciones.">
+  <meta property="og:url" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/">
+  <meta property="og:image" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/images/persona-01.jpg">
+  <meta property="og:image:alt" content="Clon con IA al lado de la foto real">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='900' text-anchor='middle' fill='%23DDF344'%3EIT%3C/text%3E%3C/svg%3E">
+
   <title>Ian Toledo — AI Content Creator</title>
   <style>
     :root {
@@ -914,6 +927,98 @@
     /* Botón de WhatsApp en Contacto */
     .contact .btn { gap:10px; }
     .wsp-icon { width:22px; height:22px; flex-shrink:0; color:#25D366; }
+    /* Planes sin precio */
+    .plans { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+    .plan { position:relative; display:flex; flex-direction:column; background:var(--panel); border:1px solid var(--line); border-radius:15px; padding:28px; }
+    .plan-featured { border:2px solid var(--lime); box-shadow:0 0 30px rgba(221,243,68,.12); }
+    .plan-tag { position:absolute; top:-12px; left:28px; padding:5px 10px; border-radius:6px; background:var(--lime); color:var(--black); font-size:11px; font-weight:900; letter-spacing:.12em; }
+    .plan-top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .plan-name { color:var(--lime); font-size:13px; font-weight:900; letter-spacing:.15em; text-transform:uppercase; }
+    .plan h3 { margin:22px 0 8px; font-size:clamp(22px,2.4vw,28px); line-height:1.05; letter-spacing:-.05em; text-transform:uppercase; }
+    .plan > p { margin:0 0 20px; color:var(--muted); font-size:15px; line-height:1.5; }
+    .plan ul { list-style:none; margin:0 0 26px; padding:18px 0 0; border-top:1px solid var(--line); display:grid; gap:11px; }
+    .plan li { position:relative; padding-left:26px; font-size:15px; line-height:1.4; color:#dcdcdc; }
+    .plan li:before { content:""; position:absolute; left:0; top:3px; width:15px; height:15px; border-radius:50%; background:rgba(221,243,68,.14); border:1px solid var(--lime); }
+    .plan li:after { content:""; position:absolute; left:5px; top:6px; width:4px; height:7px; border:solid var(--lime); border-width:0 2px 2px 0; transform:rotate(45deg); }
+    .plan-btn { margin-top:auto; width:100%; font-size:14px; text-align:center; }
+    .plan-volume { display:flex; align-items:center; gap:12px; margin:18px 0 10px; }
+    .plan-volume b { font-size:clamp(56px,6vw,76px); line-height:.85; font-weight:950; letter-spacing:-.07em; color:var(--white); }
+    .plan-featured .plan-volume b { color:var(--lime); }
+    .plan-volume span { color:var(--muted); font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; line-height:1.25; }
+    .plan-note { display:block; margin-top:12px; color:var(--muted); font-size:13px; text-align:center; }
+    .plan-total { margin:0 0 22px; text-align:center; padding:12px 14px; border-radius:10px; background:rgba(221,243,68,.08); border:1px solid rgba(221,243,68,.3); font-size:15px; }
+    .plan-total b { color:var(--lime); font-weight:900; }
+    .plan-price { display:flex; align-items:baseline; gap:6px; margin:0 0 12px; }
+    .plan-price b { font-size:24px; font-weight:900; letter-spacing:-.03em; color:var(--white); }
+    .plan-price span { color:var(--muted); font-size:14px; }
+    .plan-featured .plan-price b { color:var(--lime); font-size:20px; letter-spacing:.02em; }
+    @media (max-width:760px) {
+      .plans { grid-template-columns:1fr; gap:22px; }
+      .plan { padding:24px 20px; }
+    }
+    /* Preguntas frecuentes (desplegables) */
+    .faq { display:grid; gap:12px; }
+    .faq-item { background:var(--panel); border:1px solid var(--line); border-radius:14px; transition:border-color .25s; }
+    .faq-item[open] { border-color:rgba(221,243,68,.45); }
+    .faq-item summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:18px; padding:20px 24px; font-size:17px; font-weight:800; letter-spacing:-.02em; }
+    .faq-item summary::-webkit-details-marker { display:none; }
+    .faq-item summary:hover { color:var(--lime); }
+    .faq-item summary:focus-visible { outline:2px solid var(--lime); outline-offset:3px; border-radius:14px; }
+    .faq-icon { position:relative; flex:0 0 30px; width:30px; height:30px; border:1px solid rgba(221,243,68,.55); border-radius:50%; }
+    .faq-icon:before, .faq-icon:after { content:""; position:absolute; left:50%; top:50%; width:12px; height:2px; background:var(--lime); transform:translate(-50%,-50%); transition:transform .25s; }
+    .faq-icon:after { transform:translate(-50%,-50%) rotate(90deg); }
+    .faq-item[open] .faq-icon:after { transform:translate(-50%,-50%) rotate(0deg); }
+    .faq-answer { padding:0 24px 24px; }
+    .faq-answer p { margin:0; color:var(--muted); font-size:15px; line-height:1.6; }
+    .faq-answer p + p, .faq-answer .faq-list + p { margin-top:12px; }
+    .faq-list { margin:14px 0 0; padding:0; list-style:none; display:grid; gap:10px; }
+    .faq-list li { position:relative; padding-left:22px; color:var(--muted); font-size:15px; line-height:1.55; }
+    .faq-list li:before { content:""; position:absolute; left:2px; top:.6em; width:8px; height:8px; border-radius:50%; background:var(--lime); }
+    .faq-list b { color:var(--white); }
+    .faq-split { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:36px; align-items:start; }
+    .faq-split .faq-examples { margin-top:0; }
+    .faq-text .faq-list + p { margin-top:16px; }
+    .faq-audio { margin-top:14px; padding:14px; border:1px solid rgba(221,243,68,.35); border-radius:12px; background:#151515; }
+    .faq-audio span { display:block; margin-bottom:10px; color:var(--lime); font-size:12px; font-weight:850; letter-spacing:.12em; text-transform:uppercase; }
+    .faq-audio audio { display:block; width:100%; color-scheme:dark; }
+    @media (max-width:860px) {
+      .faq-split { grid-template-columns:1fr; gap:20px; }
+    }
+    .faq-examples { display:grid; grid-template-columns:repeat(2,minmax(0,220px)); gap:14px; margin-top:18px; }
+    .faq-examples figure { margin:0; }
+    .faq-media { position:relative; aspect-ratio:9/16; overflow:hidden; border-radius:12px; border:1px solid rgba(221,243,68,.35); background:#151515; }
+    .faq-media img, .faq-media video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+    .faq-examples figcaption { margin-top:8px; color:var(--lime); font-size:12px; font-weight:850; letter-spacing:.12em; text-transform:uppercase; }
+    @media (max-width:760px) {
+      .faq-item summary { padding:17px 18px; font-size:16px; }
+      .faq-answer { padding:0 18px 18px; }
+      .faq-examples { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+    }
+    /* Menú: que los textos no se partan en dos líneas */
+    .brand, .navlinks a { white-space:nowrap; }
+    /* Pantallas medianas: el menú pasa a ser desplegable, igual que en celular */
+    @media (max-width:1000px) {
+      .menu { display:block; }
+      .navlinks { display:none; position:absolute; top:76px; left:0; right:0; padding:18px; border:1px solid var(--line); border-radius:12px; background:#101010; flex-direction:column; align-items:stretch; gap:18px; }
+      .navlinks.open { display:flex; }
+    }
+    /* Planes: brillo y elevación al pasar el mouse (solo en dispositivos con mouse) */
+    .plan { transition:opacity .7s ease, transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+    @media (hover:hover) {
+      .plan:hover { transform:translateY(-8px); border-color:var(--lime); box-shadow:0 0 0 1px rgba(221,243,68,.25), 0 0 38px rgba(221,243,68,.18), 0 22px 50px rgba(0,0,0,.55); }
+      .plan-featured:hover { box-shadow:0 0 0 1px rgba(221,243,68,.35), 0 0 55px rgba(221,243,68,.3), 0 22px 50px rgba(0,0,0,.55); }
+      .plan:hover .plan-volume b { color:var(--lime); }
+      .plan-volume b { transition:color .3s ease; }
+    }
+    /* Celular: el texto de los servicios usa todo el ancho; solo el título deja lugar a la flecha */
+    @media (max-width:760px) {
+      .combo-head { padding-right:0; }
+      .combo-head > div:first-child { padding-right:52px; }
+      .faq-examples figcaption { font-size:11px; letter-spacing:.08em; }
+    }
+    /* Planes: el total y el botón quedan alineados abajo en las tres tarjetas */
+    .plan > .plan-total { margin-top:auto; margin-bottom:22px; }
+    .plan-total + .plan-btn { margin-top:0; }
   </style>
 </head>
 <body>
@@ -924,7 +1029,9 @@
       <a href="#servicios">Servicios</a>
       <a href="#clones">Clones</a>
       <a href="#avatares">Avatares</a>
+      <a href="#planes">Planes</a>
       <a href="#proceso">Proceso</a>
+      <a href="#faq">Preguntas frecuentes</a>
       <a class="nav-cta" href="#contacto">Hablemos</a>
     </nav>
   </header>
@@ -938,7 +1045,7 @@
           <p class="hero-copy">Creo clones digitales y avatares con inteligencia artificial para marcas personales y empresas que quieren producir contenido de forma constante.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#clones">Ver proyectos ↓</a>
-            <a class="btn" href="#contacto">Hablemos de tu proyecto</a>
+            <a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20quiero%20pedir%20un%20video%20de%20prueba%20para%20mi%20marca." target="_blank" rel="noopener noreferrer">Pedí un video de prueba</a>
           </div>
         </div>
         <div class="hero-art reveal">
@@ -1030,6 +1137,44 @@
         </div>
       </section>
 
+      <section id="planes">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">PLANES</div><h2>Elegí tu<br><span class="lime">plan.</span></h2></div>
+          <p>Paquetes de contenido según el volumen que necesitás. Se entregan completos, sin suscripción. El estilo de edición lo definimos juntos, según tu marca.</p>
+        </div>
+        <div class="plans">
+          <article class="plan reveal">
+            <span class="plan-name">Solo contenido</span>
+            <div class="plan-volume"><b>8</b><span>videos<br>por paquete</span></div>
+            <div class="plan-price"><b>USD 360</b><span>/ paquete</span></div>
+            <p>Para mantener presencia constante en redes.</p>
+            <ul><li>Clon digital o avatar IA</li><li>2 aperturas diferentes por video</li><li>Edición adaptada a tu marca</li><li>Formato vertical listo para publicar</li></ul>
+            <p class="plan-total"><b>16 piezas de contenido por paquete</b></p>
+            <a class="btn plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20paquete%20de%208%20videos." target="_blank" rel="noopener noreferrer">Quiero este paquete</a>
+          </article>
+          <article class="plan reveal">
+            <span class="plan-name">Solo contenido</span>
+            <div class="plan-volume"><b>12</b><span>videos<br>por paquete</span></div>
+            <div class="plan-price"><b>USD 480</b><span>/ paquete</span></div>
+            <p>Para marcas que quieran volumen para competir.</p>
+            <ul><li>Clon digital o avatar IA</li><li>2 aperturas diferentes por video</li><li>Edición adaptada a tu marca</li><li>Formato vertical listo para publicar</li></ul>
+            <p class="plan-total"><b>24 piezas de contenido por paquete</b></p>
+            <a class="btn plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20paquete%20de%2012%20videos." target="_blank" rel="noopener noreferrer">Quiero este paquete</a>
+          </article>
+          <article class="plan plan-featured reveal">
+            <span class="plan-tag">CONTENIDO + ESTRATEGIA</span>
+            <span class="plan-name">Seguimiento · 3 meses</span>
+            <div class="plan-volume"><b>15</b><span>videos<br>por mes</span></div>
+            <div class="plan-price"><b>A consultar</b></div>
+            <p>Trabajamos juntos 3 meses con seguimiento y estrategia.</p>
+            <ul><li>Clon digital o avatar IA</li><li>3 aperturas diferentes por video</li><li>Edición adaptada a tu marca</li><li>Formato vertical listo para publicar</li><li>Carruseles animados</li><li>Estrategia de contenido</li><li>Análisis de la competencia</li><li>Seguimiento mensual</li></ul>
+            <p class="plan-total"><b>45 piezas de contenido por mes</b></p>
+            <a class="btn btn-primary plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Me%20interesa%20el%20plan%20de%20seguimiento%20y%20estrategia%20de%203%20meses.%20%C2%BFCoordinamos%20una%20llamada%3F" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+          </article>
+        </div>
+      </section>
+
+
       <section id="proceso">
         <div class="section-head reveal">
           <div><div class="eyebrow">¿CÓMO TRABAJO?</div><h2>De la idea<br>al video.</h2></div>
@@ -1045,7 +1190,93 @@
       <section id="contacto">
         <div class="contact reveal">
           <div><div class="eyebrow">¿TENÉS UN PROYECTO EN MENTE?</div><h2>Hagamos<br>que suceda.</h2></div>
-          <div><p>Hablame para analizar tu caso y ver exactamente dónde te puedo ayudar.</p><a class="btn" href="https://w.app/iantoledo" target="_blank" rel="noopener noreferrer"><svg class="wsp-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Contactame</span></a><div class="contact-alt">¿Preferís por mail?<br><a href="mailto:ian.toledo.3366@gmail.com">ian.toledo.3366@gmail.com</a></div></div>
+          <div><p>Pedime un video de prueba y mirá cómo se vería tu marca antes de decidir.</p><a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20quiero%20pedir%20un%20video%20de%20prueba%20para%20mi%20marca." target="_blank" rel="noopener noreferrer"><svg class="wsp-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Pedí tu video de prueba</span></a><div class="contact-alt">¿Preferís por mail?<br><a href="mailto:ian.toledo.3366@gmail.com">ian.toledo.3366@gmail.com</a></div></div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">PREGUNTAS FRECUENTES</div><h2>¿Tenés<br><span class="lime">dudas?</span></h2></div>
+          <p>Lo que más me preguntan antes de empezar. Si no encontrás tu respuesta, escribime.</p>
+        </div>
+        <div class="faq">
+          <details class="faq-item reveal">
+            <summary>¿Qué necesito para empezar?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer faq-split">
+              <div class="faq-text">
+                <p>Para crear tu clon necesito dos cosas:</p>
+                <ul class="faq-list">
+                  <li><b>Una foto o un video tuyo en primer plano</b>, con buena iluminación.</li>
+                  <li><b>Un audio de hasta 3 minutos</b> hablando como te gustaría sonar: tu tono, tu ritmo y tu forma de expresarte.</li>
+                </ul>
+                <p>Te dejo un ejemplo de cada uno:</p>
+                <div class="faq-audio">
+                  <span>Audio de ejemplo</span>
+                  <audio controls preload="metadata" src="videos/audio%20clon%20preguntas.mp3">Tu navegador no puede reproducir el audio.</audio>
+                </div>
+              </div>
+              <div class="faq-examples">
+
+                <figure><div class="faq-media"><img src="images/Clon%20preguntas%20foto.jpg" alt="Ejemplo de foto en primer plano con buena iluminación" loading="lazy"></div><figcaption>Foto de ejemplo</figcaption></figure>
+                <figure><div class="faq-media" data-video="videos/Clon%20preguntas.mp4"></div><figcaption>Video de ejemplo</figcaption></figure>
+              </div>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Cuánto tarda la entrega?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Trabajo por paquetes: arranco la producción cuando ya tengo tus recursos y la idea está definida. Hay dos formas de hacerlo:</p>
+              <ul class="faq-list">
+                <li><b>Me ocupo de todo.</b> En las primeras 48 h desde que hablamos definimos el contenido, y te entrego el paquete completo en 72 h. Si me das libertad total, puede ser incluso antes.</li>
+                <li><b>Con tu participación.</b> Vos aprobás los guiones, el estilo del avatar y el contexto del clon (fondo, ropa y tema del que habla). Los tiempos dependen de qué tan rápido aprobemos cada parte.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Puedo pedir cambios?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Sí. Primero definimos juntos la idea, el guion, el avatar o clon, el outfit, el fondo y la voz. Con eso aprobado te entrego el primer video, y no avanzo con el resto hasta que estés conforme.</p>
+              <ul class="faq-list">
+                <li><b>Hasta 3 ajustes por video:</b> música, videos de stock, jerarquía de los subtítulos o el gancho del inicio.</li>
+                <li><b>1 reformulación completa por paquete</b>, por si querés cambiar el enfoque desde cero.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Los videos son míos?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Sí, completamente. Podés usarlos donde quieras: redes, tu web, anuncios pagos o cualquier otro canal.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Sirve para mi rubro?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Sí, sirve para cualquier rubro. No siempre tiene que ser alguien hablando a cámara; hay muchos formatos posibles:</p>
+              <ul class="faq-list">
+                <li>Tu clon o un avatar hablando a cámara.</li>
+                <li>Avatares estilo UGC que presentan y recomiendan productos.</li>
+                <li>Voz en off con imágenes, videos de stock y textos en pantalla.</li>
+                <li>Videos con cambios de escenario y edición dinámica.</li>
+                <li>Carruseles animados.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Cómo se paga?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <ul class="faq-list">
+                <li><b>Pago adelantado:</b> 10% de descuento.</li>
+                <li><b>En dos partes:</b> 50% al empezar y 50% al terminar la entrega.</li>
+              </ul>
+              <p>Acepto transferencias en dólares por Wise o cripto (USDT / USDC).</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>¿Hay permanencia mínima?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>No. Cada plan es un paquete: lo pedís cuando necesitás contenido, te lo entrego y ahí termina. Si querés seguir, lo renovás. No hay contratos ni cancelaciones.</p>
+            </div>
+          </details>
         </div>
       </section>
     </div>
