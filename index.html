@@ -1396,7 +1396,16 @@
         img.src = `images/${prefix}-${String(i + 1).padStart(2, '0')}.jpg`;
         img.alt = '';
         img.loading = 'lazy';
-        img.onerror = () => img.remove();
+        // Si falla (por ejemplo, un corte de señal en el celular), reintenta 2 veces antes de rendirse.
+        img.onerror = () => {
+          const tries = Number(img.dataset.tries || 0);
+          if (tries < 2) {
+            img.dataset.tries = String(tries + 1);
+            setTimeout(() => { img.src = img.src.split('?')[0] + '?r=' + (tries + 1); }, 1200);
+            return;
+          }
+          img.remove();
+        };
         btn.appendChild(img);
         btn.addEventListener('click', event => {
           event.stopPropagation();
@@ -1434,6 +1443,12 @@
         img.alt = `${label} ${index + 1}`;
         img.loading = index < 2 ? 'eager' : 'lazy';
         img.onerror = () => {
+          const tries = Number(img.dataset.tries || 0);
+          if (tries < 2) {
+            img.dataset.tries = String(tries + 1);
+            setTimeout(() => { img.src = img.src.split('?')[0] + '?r=' + (tries + 1); }, 1200);
+            return;
+          }
           img.remove();
           const placeholder = document.createElement('div');
           placeholder.className = 'focus-placeholder';
