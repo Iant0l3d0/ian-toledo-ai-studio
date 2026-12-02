@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/">
   <meta property="og:image" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/images/og-share.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="1200">
   <meta property="og:image:alt" content="Logo IT en verde lima — Ian Toledo, clones, animaciones y avatares con IA">
   <meta name="twitter:image" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/images/og-share.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -1044,6 +1044,7 @@
 
     .ticker { margin-inline:calc(50% - 50vw); overflow:hidden; border-block:1px solid var(--line); background:#0c0c0c; padding:16px 0; }
     .ticker-track { display:flex; width:max-content; animation:ticker 30s linear infinite; }
+    .ticker-group { display:flex; flex:none; }
     .ticker-track span { font-size:clamp(20px,2.6vw,32px); font-weight:950; text-transform:uppercase; letter-spacing:-.045em; white-space:nowrap; padding-left:30px; }
     .ticker-track span:nth-child(even) { color:transparent; -webkit-text-stroke:1px var(--white); }
     .ticker-track i { font-style:normal; color:var(--lime); padding-left:30px; -webkit-text-stroke:0; }
@@ -1134,6 +1135,15 @@
       }
     }
 
+    /* Videos: el marco se ilumina al pasar el mouse */
+    .reel-card, .project, .faq-media, .hero-video-frame { transition:border-color .3s ease, box-shadow .3s ease; }
+    @media (hover:hover) {
+      .reel-card:hover, .project:hover, .faq-media:hover, .hero-video-frame:hover {
+        border-color:var(--lime);
+        box-shadow:0 0 0 2px rgba(221,243,68,.35), 0 0 28px rgba(221,243,68,.5), 0 0 64px rgba(221,243,68,.25), 0 18px 48px rgba(0,0,0,.5);
+      }
+    }
+
     /* Desplegables de servicios: se iluminan y se elevan al pasar el mouse */
     .service-combo { transition:opacity .7s ease, transform .3s ease, border-color .3s ease, box-shadow .3s ease, background .3s ease; }
     .service-combo:after { transition:border-color .3s ease, box-shadow .3s ease, transform .5s ease; }
@@ -1193,7 +1203,7 @@
           </div>
         </div>
         <div class="hero-art reveal">
-          <div class="hero-video-frame" data-video="videos/hero-showcase.mp4">
+          <div class="hero-video-frame" data-video="videos/hero-showcase.mp4" data-poster="images/miniaturas/hero-showcase.jpg">
             <div class="hero-video-placeholder">
               <span class="video-kicker">VIDEO DESTACADO</span>
               <span class="video-play" aria-hidden="true">▶</span>
@@ -1207,8 +1217,8 @@
 
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Contenido sin límite<i>✦</i></span>
-          <span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Contenido sin límite<i>✦</i></span>
+          <div class="ticker-group"><span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Contenido sin límite<i>✦</i></span></div>
+          <div class="ticker-group"><span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Contenido sin límite<i>✦</i></span></div>
         </div>
       </div>
 
@@ -1287,7 +1297,7 @@
           <p>Personajes y explicaciones animadas que frenan el scroll. Solo necesito una imagen y tu voz: el personaje habla por vos, explica tu servicio y presenta tus productos.</p>
         </div>
         <div class="reel-grid">
-          <article class="reel-card reveal"><div class="media" data-video="videos/animacion-01.mp4">
+          <article class="reel-card reveal"><div class="media" data-video="videos/animacion-01.mp4" data-poster="images/miniaturas/animacion-01.jpg">
             <div class="media-placeholder scene scene-explica" aria-hidden="true">
               <div class="scene-bubble"><span>¿Sabías que…?</span></div>
               <div class="prop-bars"><i></i><i></i><i></i></div>
@@ -1296,7 +1306,7 @@
               <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
             </div>
           </div><div class="project-info"><div><h3>Explicativo animado</h3><p>Tu servicio, fácil de entender</p></div><span class="pill">VOZ EN OFF</span></div></article>
-          <article class="reel-card reveal"><div class="media" data-video="videos/animacion-02.mp4">
+          <article class="reel-card reveal"><div class="media" data-video="videos/animacion-02.mp4" data-poster="images/miniaturas/animacion-02.jpg">
             <div class="media-placeholder scene scene-marca" aria-hidden="true">
               <div class="scene-bubble"><span>¡Hola! Soy tu marca</span></div>
               <div class="toon"><div class="toon-head"><span class="eye"></span><span class="eye"></span><span class="mouth"></span></div><div class="toon-body"></div></div>
@@ -1304,7 +1314,7 @@
               <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
             </div>
           </div><div class="project-info"><div><h3>Personaje de marca</h3><p>Tu imagen en versión animada</p></div><span class="pill">VOZ EN OFF</span></div></article>
-          <article class="reel-card reveal"><div class="media" data-video="videos/animacion-03.mp4">
+          <article class="reel-card reveal"><div class="media" data-video="videos/animacion-03.mp4" data-poster="images/miniaturas/animacion-03.jpg">
             <div class="media-placeholder scene scene-producto" aria-hidden="true">
               <div class="scene-bubble"><span>Mirá esto 👀</span></div>
               <div class="prop-box"></div>
@@ -1562,6 +1572,7 @@
       video.controls = true;
       video.playsInline = true;
       video.preload = 'metadata';
+      if (slot.dataset.poster) video.poster = slot.dataset.poster;
       video.addEventListener('error', () => {
         // Aviso en la consola (F12) para saber por qué no cargó. No cambia nada visible en la página.
         const motivos = { 1:'carga cancelada', 2:'error de red', 3:'el navegador no pudo decodificar el video (formato/códec)', 4:'no se encuentra el archivo o el formato no es compatible' };
@@ -1575,6 +1586,26 @@
       });
     });
 
+
+        // Ticker en bucle sin fin: repite el texto hasta que cada mitad cubra más que el ancho de la pantalla.
+    (function () {
+      const track = document.querySelector('.ticker-track');
+      if (!track) return;
+      const groups = track.querySelectorAll('.ticker-group');
+      const base = groups[0].innerHTML;
+      function fill() {
+        let html = base;
+        groups[0].innerHTML = base;
+        let guard = 0;
+        while (groups[0].offsetWidth < window.innerWidth + 50 && guard++ < 12) {
+          html += base;
+          groups[0].innerHTML = html;
+        }
+        groups[1].innerHTML = html;
+      }
+      fill();
+      window.addEventListener('resize', fill);
+    })();
 
     // Botón debajo del video principal: lo reproduce (si el video ya está cargado).
     document.getElementById('heroPlay').addEventListener('click', () => {
