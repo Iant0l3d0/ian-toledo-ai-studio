@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videos explicativos animados — Ian Toledo</title>
+  <meta name="description" content="Ejemplos de videos explicativos animados por Ian Toledo.">
+  <meta name="theme-color" content="#080808">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Videos explicativos animados — Ian Toledo">
+  <meta property="og:description" content="Ejemplos de videos explicativos animados.">
+  <meta property="og:url" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/v1/">
+  <meta property="og:image" content="https://iant0l3d0.github.io/ian-toledo-ai-studio/v1/poster-01.jpg">
+  <style>
+    :root { --lime: #DDF344; --bg: #080808; --fg: #f4f4f4; }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { background: var(--bg); overflow-x: hidden; }
+    body {
+      min-height: 100vh; min-height: 100dvh; color: var(--fg);
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; padding: 16px 0;
+    }
+
+    /* Enlace a la web completa */
+    .top-link {
+      display: inline-block; padding: 8px 16px; border-radius: 999px;
+      border: 1px solid rgba(221,243,68,.55); color: var(--lime);
+      font-size: 13px; font-weight: 700; text-decoration: none;
+      transition: background .2s, color .2s;
+    }
+    .top-link:hover { background: var(--lime); color: #080808; }
+
+    /* Puntos */
+    .dots { display: flex; gap: 8px; align-items: center; }
+    .dots button {
+      width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; cursor: pointer;
+      background: rgba(255,255,255,.3); transition: width .3s, background .3s;
+    }
+    .dots button[aria-current="true"] { width: 24px; background: var(--lime); }
+
+    /* Carrusel */
+    .shell { position: relative; width: 100%; max-width: 900px; --w: min(64vw, 320px, 40vh, 40dvh); }
+    .track {
+      position: relative; width: 100%; height: calc(var(--w) * 16 / 9 + 16px);
+      touch-action: pan-y; user-select: none; cursor: grab;
+    }
+    .track.is-dragging { cursor: grabbing; }
+    .slide {
+      position: absolute; left: 50%; top: 50%; width: var(--w); aspect-ratio: 9 / 16;
+      transform: translate(calc(-50% + var(--x, 0px)), -50%) scale(var(--s, .76));
+      opacity: var(--o, 0); filter: var(--f, blur(3px) brightness(.55)); z-index: var(--z, 0);
+      border: 2px solid rgba(221,243,68,.3); border-radius: 16px; overflow: hidden; background: #000;
+      transition: transform .62s cubic-bezier(.22,.61,.36,1), opacity .62s ease, filter .62s ease, border-color .62s ease;
+      cursor: pointer;
+    }
+    .slide video { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .slide.active {
+      --x: 0px; --s: 1; --o: 1; --f: none; --z: 5; cursor: default;
+      border: 3px solid var(--lime);
+      box-shadow: 0 0 34px rgba(221,243,68,.25), 0 20px 55px rgba(0,0,0,.58);
+    }
+    .slide.active video { pointer-events: auto; }
+    .slide.prev, .slide.next { --s: .76; --o: .5; --f: blur(3px) brightness(.6); --z: 3; }
+    .slide.far { --s: .7; --o: 0; --z: 0; pointer-events: none; }
+
+    /* Flechas a los costados */
+    .arrow {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 10;
+      width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+      border: 1px solid rgba(221,243,68,.55); background: rgba(17,17,17,.85); color: var(--lime);
+      font-size: 20px; line-height: 1; display: grid; place-items: center;
+      transition: background .2s, color .2s;
+    }
+    .arrow:hover { background: var(--lime); color: #080808; }
+    .arrow.left { left: 8px; }
+    .arrow.right { right: 8px; }
+
+    a.btn {
+      display: inline-block; padding: 12px 22px; border-radius: 999px;
+      background: var(--lime); color: #080808; font-weight: 700; text-decoration: none;
+    }
+    p { font-size: 14px; opacity: .7; }
+  </style>
+</head>
+<body>
+  <a class="top-link" href="https://iant0l3d0.github.io/ian-toledo-ai-studio/">Mirá el resto de servicios &rarr;</a>
+
+  <div class="dots" id="dots" role="tablist" aria-label="Videos">
+    <button type="button" aria-label="Video 1" aria-current="true"></button>
+    <button type="button" aria-label="Video 2" aria-current="false"></button>
+    <button type="button" aria-label="Video 3" aria-current="false"></button>
+  </div>
+
+  <div class="shell">
+    <div class="track" id="track">
+      <div class="slide far"><video src="../videos/animacion-01.mp4" poster="poster-01.jpg" playsinline preload="none"></video></div>
+      <div class="slide far"><video src="../videos/animacion-02.mp4" poster="poster-02.jpg" playsinline preload="none"></video></div>
+      <div class="slide far"><video src="../videos/animacion-03.mp4" poster="poster-03.jpg" playsinline preload="none"></video></div>
+    </div>
+    <button type="button" class="arrow left" id="prev" aria-label="Video anterior">&#8249;</button>
+    <button type="button" class="arrow right" id="next" aria-label="Video siguiente">&#8250;</button>
+  </div>
+
+  <a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20los%20videos%20y%20quiero%20un%20video%20de%20prueba%20para%20mi%20marca." target="_blank" rel="noopener noreferrer">Pedí un video de prueba</a>
+  <p>Ian Toledo · Videos animados con IA</p>
+
+  <script>
+    (function () {
+      var shell = document.querySelector('.shell');
+      var track = document.getElementById('track');
+      var slides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
+      var vids = slides.map(function (s) { return s.querySelector('video'); });
+      var dots = Array.prototype.slice.call(document.querySelectorAll('#dots button'));
+      var total = slides.length, active = 0, timer = null, hover = false, playing = false;
+      var startX = null, dragged = false, suppress = false;
+
+      function render() {
+        var w = slides[0].offsetWidth || 240;
+        var offset = w * 0.92;
+        slides.forEach(function (s, i) {
+          var d = i - active;
+          if (d > total / 2) d -= total;
+          if (d < -total / 2) d += total;
+          s.classList.remove('active', 'prev', 'next', 'far');
+          s.style.setProperty('--x', d * offset + 'px');
+          s.classList.add(d === 0 ? 'active' : (d < 0 ? 'prev' : 'next'));
+          vids[i].controls = (d === 0);
+          if (d !== 0) vids[i].pause();
+        });
+        dots.forEach(function (b, i) { b.setAttribute('aria-current', i === active ? 'true' : 'false'); });
+      }
+
+      function stop() { if (timer) clearInterval(timer); timer = null; }
+      function start() {
+        stop();
+        if (hover || playing || document.hidden) return;
+        timer = setInterval(function () { move(1, false); }, 6000);
+      }
+      function move(dir, reset) {
+        active = (active + dir + total) % total;
+        render();
+        if (reset !== false) start();
+      }
+      function goTo(i) { active = i; render(); start(); }
+
+      document.getElementById('prev').addEventListener('click', function () { move(-1); });
+      document.getElementById('next').addEventListener('click', function () { move(1); });
+      dots.forEach(function (b, i) { b.addEventListener('click', function () { goTo(i); }); });
+
+      track.addEventListener('click', function (e) {
+        if (suppress) return;
+        var s = e.target.closest('.slide');
+        if (!s) return;
+        if (s.classList.contains('prev')) move(-1);
+        else if (s.classList.contains('next')) move(1);
+      });
+
+      track.addEventListener('pointerdown', function (e) { startX = e.clientX; dragged = false; });
+      track.addEventListener('pointermove', function (e) {
+        if (startX === null || dragged) return;
+        if (Math.abs(e.clientX - startX) > 10) { dragged = true; track.classList.add('is-dragging'); }
+      });
+      function endDrag(e) {
+        if (startX === null) return;
+        var dist = e.clientX - startX, was = dragged;
+        startX = null; dragged = false; track.classList.remove('is-dragging');
+        if (was) {
+          suppress = true;
+          if (Math.abs(dist) > 40) move(dist < 0 ? 1 : -1);
+          setTimeout(function () { suppress = false; }, 180);
+        }
+      }
+      track.addEventListener('pointerup', endDrag);
+      track.addEventListener('pointercancel', function () { startX = null; dragged = false; track.classList.remove('is-dragging'); });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') move(-1);
+        else if (e.key === 'ArrowRight') move(1);
+      });
+
+      shell.addEventListener('mouseenter', function () { hover = true; stop(); });
+      shell.addEventListener('mouseleave', function () { hover = false; start(); });
+      document.addEventListener('visibilitychange', start);
+      window.addEventListener('resize', render);
+
+      // Mientras un video se reproduce no gira; al terminar pasa al siguiente.
+      vids.forEach(function (v, i) {
+        v.addEventListener('play', function () {
+          playing = true; stop();
+          vids.forEach(function (o, k) { if (k !== i) o.pause(); });
+        });
+        v.addEventListener('pause', function () { playing = false; });
+        v.addEventListener('ended', function () { playing = false; move(1); });
+      });
+
+      render();
+      start();
+    })();
+  </script>
+</body>
+</html>
