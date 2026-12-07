@@ -30,7 +30,7 @@
       --muted: #a5a5a5;
       --line: rgba(253,254,255,.16);
       --panel: #111111;
-      --max: 1180px;
+      --max: 1360px;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -1161,6 +1161,8 @@
       .service-combo h3 { transition:color .3s ease; }
     }
 
+    @media (min-width:981px) { .steps.steps-4 { grid-template-columns:repeat(4,1fr); } }
+
     /* Avatares: los 3 en una sola fila */
     @media (min-width:761px) { #avatares .project-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
   </style>
@@ -1185,9 +1187,9 @@
     <div class="wrap">
       <section class="hero" id="inicio" style="border:0">
         <div class="reveal">
-          <div class="eyebrow">AI CONTENT CREATOR · PRODUCCIÓN AUDIOVISUAL</div>
-          <h1>Una imagen.<br><span class="headline-line">Contenido</span><br><span class="lime">sin límite.</span></h1>
-          <p class="hero-copy">Creo clones digitales y avatares con inteligencia artificial para marcas personales y empresas que quieren producir contenido de forma constante.</p>
+          <div class="eyebrow">EDITOR DE VIDEO + IA · PARA INFOPRODUCTORES</div>
+          <h1>Contenido<br>que vende<br><span class="lime">sin grabarte.</span></h1>
+          <p class="hero-copy">Edito tu contenido y, si no querés grabarte, lo resuelvo con clones, avatares y animaciones con IA.</p>
           <div class="formula" aria-label="Una imagen más tu voz es igual a clones, animaciones y avatares">
             <span class="f-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 4 3.5 3-2.5 4 3.5"/></svg>Una imagen</span>
             <span class="f-op">+</span>
@@ -1199,7 +1201,7 @@
           </div>
           <div class="actions">
             <a class="btn btn-primary" href="#clones">Ver proyectos ↓</a>
-            <a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20quiero%20pedir%20un%20video%20de%20prueba%20para%20mi%20marca." target="_blank" rel="noopener noreferrer">Pedí un video de prueba</a>
+            <a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20quiero%20consultarte%20por%20contenido%20para%20mi%20marca." target="_blank" rel="noopener noreferrer">Escribime por WhatsApp</a>
           </div>
         </div>
         <div class="hero-art reveal">
@@ -1217,15 +1219,15 @@
 
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <div class="ticker-group"><span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Contenido sin límite<i>✦</i></span></div>
-          <div class="ticker-group"><span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Contenido sin límite<i>✦</i></span></div>
+          <div class="ticker-group"><span>Edición de video<i>✦</i></span><span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Estrategia de contenido<i>✦</i></span></div>
+          <div class="ticker-group"><span>Edición de video<i>✦</i></span><span>Clones digitales<i>✦</i></span><span>Animaciones con IA<i>✦</i></span><span>Avatares IA<i>✦</i></span><span>Estrategia de contenido<i>✦</i></span></div>
         </div>
       </div>
 
       <section id="servicios">
         <div class="section-head reveal">
           <div><h2>¿Qué servicio<br><span class="lime">ofrezco?</span></h2></div>
-          <p>Con una imagen y tu voz desarrollo clones, animaciones y avatares con IA para marcas y empresas que quieran competir en redes sociales, logrando mayor volumen de ventas sin frenar su operación por grabaciones constantes.</p>
+          <p>Edito tu contenido y, si no querés grabarte o mostrar tu cara, lo resuelvo igual: con un clon que usa tu imagen y tu voz, con animaciones o con avatares. Elegimos juntos la estrategia de contenido orgánico que más te ayude a crecer.</p>
         </div>
         <div class="service-stack">
           <article class="service service-combo reveal">
@@ -1245,7 +1247,7 @@
           </article>
           <article class="service service-combo reveal">
             <div class="combo-head" role="button" tabindex="0" aria-expanded="false" aria-controls="combo-animaciones">
-              <div><div class="num">02 / ANIMACIONES CON IA</div><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9.5" r="5.5"/><circle cx="10" cy="8.5" r=".9" fill="currentColor"/><circle cx="14" cy="8.5" r=".9" fill="currentColor"/><path d="M10 11.5c1.2.9 2.8.9 4 0M7.5 20.5c1-2.4 2.6-3.6 4.5-3.6s3.5 1.2 4.5 3.6"/></svg></div><h3>Tu historia, animada.</h3></div>
+              <div><div class="num">02 / ANIMACIONES CON IA</div><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9.5" r="5.5"/><circle cx="10" cy="8.5" r=".9" fill="currentColor"/><circle cx="14" cy="8.5" r=".9" fill="currentColor"/><path d="M10 11.5c1.2.9 2.8.9 4 0M7.5 20.5c1-2.4 2.6-3.6 4.5-3.6s3.5 1.2 4.5 3.6"/></svg></div><h3>Tu contenido animado.</h3></div>
               <div class="combo-tags"><span>Explicativos</span><span>Personaje de marca</span><span>Historias de producto</span><span>Tu voz clonada</span></div>
               <p>Transformo tu imagen o tu marca en un personaje animado que explica, cuenta y vende con tu voz. El formato animado que hoy frena el scroll, sin cámaras ni estudio.</p>
               <span class="combo-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
@@ -1293,7 +1295,7 @@
 
       <section id="animaciones">
         <div class="section-head reveal">
-          <div><div class="eyebrow">EL FORMATO EN TENDENCIA</div><h2><span class="lime">Animaciones</span><br>con IA.</h2></div>
+          <div><h2><span class="lime">Animaciones</span><br>con IA.</h2></div>
           <p>Personajes y explicaciones animadas que frenan el scroll. Solo necesito una imagen y tu voz: el personaje habla por vos, explica tu servicio y presenta tus productos.</p>
         </div>
         <div class="reel-grid">
@@ -1350,36 +1352,36 @@
       <section id="planes">
         <div class="section-head reveal">
           <div><div class="eyebrow">PLANES</div><h2>Elegí tu<br><span class="lime">plan.</span></h2></div>
-          <p>Paquetes de contenido según el volumen que necesitás. Se entregan completos, sin suscripción. El estilo de edición lo definimos juntos, según tu marca.</p>
+          <p>Paquetes de contenido que se coordinan directo por mensaje, sin llamadas. Se entregan completos, sin suscripción. Y si querés estrategia, el plan de 3 meses arranca con una llamada.</p>
         </div>
         <div class="plans">
           <article class="plan reveal">
             <span class="plan-name">Solo contenido</span>
-            <div class="plan-volume"><b>8</b><span>animaciones<br>con IA</span></div>
+            <div class="plan-volume"><b>16</b><span>piezas de<br>contenido</span></div>
             <div class="plan-price"><b>USD 180</b><span>/ paquete</span></div>
             <p>Para mantener presencia constante en redes.</p>
             <ul><li>Animaciones con IA y voz en off</li><li>2 aperturas diferentes por video</li><li>Edición adaptada a tu marca</li><li>Formato vertical listo para publicar</li></ul>
-            <p class="plan-total"><b>16 piezas de contenido por paquete</b></p>
+            <p class="plan-total"><b>8 videos animados - Hook x2</b></p>
             <a class="btn plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20paquete%20de%208%20animaciones%20con%20IA." target="_blank" rel="noopener noreferrer">Quiero este paquete</a>
           </article>
           <article class="plan reveal">
             <span class="plan-name">Solo contenido</span>
-            <div class="plan-volume"><b>10</b><span>videos con<br>clon o avatar</span></div>
+            <div class="plan-volume"><b>20</b><span>piezas de<br>contenido</span></div>
             <div class="plan-price"><b>USD 300</b><span>/ paquete</span></div>
             <p>Para marcas que quieran volumen para competir.</p>
             <ul><li>Clon digital o avatar con IA</li><li>2 aperturas diferentes por video</li><li>Edición adaptada a tu marca</li><li>Formato vertical listo para publicar</li></ul>
-            <p class="plan-total"><b>20 piezas de contenido por paquete</b></p>
+            <p class="plan-total"><b>10 videos clon/avatar - Hook x2</b></p>
             <a class="btn plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20me%20interesa%20el%20paquete%20de%2010%20videos%20con%20clon%20o%20avatar." target="_blank" rel="noopener noreferrer">Quiero este paquete</a>
           </article>
           <article class="plan plan-featured reveal">
             <span class="plan-tag">CONTENIDO + ESTRATEGIA</span>
             <span class="plan-name">Seguimiento · 3 meses</span>
-            <div class="plan-volume"><b>15</b><span>videos<br>por mes</span></div>
+            <div class="plan-volume"><b>+45</b><span>piezas de<br>contenido por mes</span></div>
             <div class="plan-price"><b>A consultar</b></div>
             <p>Trabajamos juntos 3 meses con seguimiento y estrategia.</p>
             <ul><li>Clon digital, animación con IA o avatar IA</li><li>3 aperturas diferentes por video</li><li>Edición adaptada a tu marca</li><li>Formato vertical listo para publicar</li><li>Carruseles animados</li><li>Estrategia de contenido</li><li>Análisis de la competencia</li><li>Seguimiento mensual</li></ul>
-            <p class="plan-total"><b>+45 piezas de contenido por mes</b></p>
-            <a class="btn btn-primary plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Me%20interesa%20el%20plan%20de%20seguimiento%20y%20estrategia%20de%203%20meses.%20%C2%BFCoordinamos%20una%20llamada%3F" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+            <p class="plan-total"><b>15 videos por mes - Hook x3</b></p>
+            <a class="btn btn-primary plan-btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Me%20interesa%20el%20plan%20de%20seguimiento%20y%20estrategia%20de%203%20meses.%20%C2%BFCoordinamos%20una%20llamada%3F" target="_blank" rel="noopener noreferrer">Agendá una llamada</a>
           </article>
         </div>
       </section>
@@ -1388,19 +1390,27 @@
       <section id="proceso">
         <div class="section-head reveal">
           <div><div class="eyebrow">¿CÓMO TRABAJO?</div><h2>De la idea<br>al video.</h2></div>
-          <p>Un proceso claro para llevar una necesidad de comunicación a una pieza lista para publicar.</p>
+          <p>Dos caminos según lo que necesites: rápido por mensaje para los paquetes, o con llamada y estrategia para el plan de 3 meses.</p>
         </div>
+        <div class="eyebrow reveal" style="margin:6px 0 14px">Paquetes solo contenido</div>
         <div class="steps">
-          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5h16v11H9l-5 3z"/><path d="M8 9h8M8 12.5h5"/></svg></div><b>01 / BRIEF</b><h3>Entendemos el objetivo</h3><p>Definimos audiencia, estilo, mensaje y tipo de contenido que necesita la marca.</p></article>
-          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5z"/><path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z"/></svg></div><b>02 / DESARROLLO</b><h3>Creo el recurso con IA</h3><p>Preparo el clon, la animación o el avatar, genero las escenas y ajusto voz y presentación.</p></article>
-          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><b>03 / ENTREGA</b><h3>Video listo para usar</h3><p>Edición, subtítulos y formato final para redes o los canales que necesite el proyecto.</p></article>
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5h16v11H9l-5 3z"/><path d="M8 9h8M8 12.5h5"/></svg></div><b>01 / MENSAJE</b><h3>Lo arreglamos por WhatsApp</h3><p>Me contás qué querés, tu estilo y tus ideas. Sin llamadas ni vueltas.</p></article>
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5z"/><path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z"/></svg></div><b>02 / PRODUCCIÓN</b><h3>Edito y genero con IA</h3><p>Edición en Premiere y After Effects, más clon, avatar o animación según el paquete.</p></article>
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><b>03 / ENTREGA</b><h3>Videos listos para publicar</h3><p>Subtítulos, formato vertical y los ajustes acordados.</p></article>
+        </div>
+        <div class="eyebrow reveal" style="margin:38px 0 14px">Paquete estratégico</div>
+        <div class="steps steps-4">
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></div><b>01 / LLAMADA</b><h3>Entiendo tu negocio</h3><p>Qué vendés, a quién, cuánto querés mostrarte y qué frena tu crecimiento.</p></article>
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div><b>02 / ESTRATEGIA</b><h3>Elegimos el camino</h3><p>Te muestro opciones: con tu cara, con clon, con avatar o animaciones. Elegís vos.</p></article>
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5z"/></svg></div><b>03 / PRODUCCIÓN</b><h3>Edito y genero</h3><p>Con la estrategia clara, empiezo la edición y la generación con IA.</p></article>
+          <article class="step reveal"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><b>04 / ENTREGA</b><h3>Seguimiento mensual</h3><p>Videos listos, ajustes y revisión de resultados cada mes.</p></article>
         </div>
       </section>
 
       <section id="contacto">
         <div class="contact reveal">
           <div><div class="eyebrow">¿TENÉS UN PROYECTO EN MENTE?</div><h2>Hagamos<br>que suceda.</h2></div>
-          <div><p>Pedime un video de prueba y mirá cómo se vería tu marca antes de decidir.</p><a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20quiero%20pedir%20un%20video%20de%20prueba%20para%20mi%20marca." target="_blank" rel="noopener noreferrer"><svg class="wsp-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Pedí tu video de prueba</span></a><div class="contact-alt">¿Preferís por mail?<br><a href="mailto:ian.toledo.3366@gmail.com">ian.toledo.3366@gmail.com</a></div></div>
+          <div><p>Escribime y te muestro cómo se vería tu contenido antes de decidir. Si querés estrategia, coordinamos una llamada.</p><a class="btn" href="https://wa.me/5491166823366?text=%C2%A1Hola%20Ian%21%20Vi%20tu%20web%20y%20quiero%20pedir%20un%20video%20de%20prueba%20para%20mi%20marca." target="_blank" rel="noopener noreferrer"><svg class="wsp-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span>Pedí tu video de prueba</span></a><div class="contact-alt">¿Preferís por mail?<br><a href="mailto:ian.toledo.3366@gmail.com">ian.toledo.3366@gmail.com</a></div></div>
         </div>
       </section>
 
@@ -1479,7 +1489,7 @@
                 <li><b>Pago adelantado:</b> 10% de descuento.</li>
                 <li><b>En dos partes:</b> 50% al empezar y 50% al terminar la entrega.</li>
               </ul>
-              <p>Acepto transferencias en dólares por Wise o cripto (USDT / USDC).</p>
+              <p>Acepto transferencias en dólares por Wise o cripto (USDT / USDC). Para clientes de Argentina, también se puede pagar en pesos argentinos al tipo de cambio del día.</p>
             </div>
           </details>
           <details class="faq-item reveal">
@@ -1492,7 +1502,7 @@
       </section>
     </div>
   </main>
-  <footer class="wrap"><span>© <span id="year"></span> IAN TOLEDO</span><span>CLONES · ANIMACIONES · AVATARES IA</span><a class="footer-top-link" href="#inicio" aria-label="Volver al inicio" title="Volver al inicio">↑</a></footer>
+  <footer class="wrap"><span>© <span id="year"></span> IAN TOLEDO</span><span>EDICIÓN · CLONES · ANIMACIONES · AVATARES IA</span><a class="footer-top-link" href="#inicio" aria-label="Volver al inicio" title="Volver al inicio">↑</a></footer>
 
   <script>
     const menuBtn = document.getElementById('menuBtn');
